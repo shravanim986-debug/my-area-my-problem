@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Report Problem</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>REPORT A PROBLEM</h1>
+<p>Help Improve Your Area</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>Complaint Form</h2>
+
+<form id="reportForm">
+
+<input id="name" placeholder="Enter Your Name" required>
+
+<input id="area" placeholder="Enter Area / Street" required>
+
+<select id="type" required>
+<option value="">Select Problem</option>
+<option>Pothole</option>
+<option>Broken Streetlight</option>
+<option>Garbage</option>
+<option>Drainage</option>
+<option>Other</option>
+</select>
+
+<textarea id="description"
+placeholder="Describe Your Problem" required></textarea>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+<p id="message"></p>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
