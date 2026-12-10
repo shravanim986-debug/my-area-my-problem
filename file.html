@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Area My Problem</title>
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+<header>
+<h1>MY AREA, MY PROBLEM</h1>
+<p>Report It. Track It. Solve It.</p>
+</header>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Make Your Area Better!</h2>
+<p>See a pothole, broken streetlight or garbage?</p>
+<p>Report the problem and help improve your community.</p>
+<a href="report.html" class="btn">Report Now</a>
+</div>
+
+<div class="container">
+<h2>Our Services</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Road Problems</h3>
+<p>Report potholes and damaged roads.</p>
+</div>
+
+<div class="card">
+<h3>Streetlights</h3>
+<p>Report broken streetlights.</p>
+</div>
+
+<div class="card">
+<h3>Garbage Problems</h3>
+<p>Report garbage accumulation.</p>
+</div>
+</div>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>ABOUT OUR PROJECT</h1>
+<p>My Area, My Problem</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>About My Area, My Problem</h2>
+
+<p>
+My Area, My Problem is a civic issue reporting
+website designed to help citizens report
+problems in their local areas.
+</p>
+
+<h2>Problem Identification</h2>
+<p>
+People face problems such as potholes,
+broken streetlights and garbage accumulation.
+Many problems remain unresolved because
+citizens do not know where to report them.
+</p>
+
+<h2>Our Objectives</h2>
+<ul>
+<li>Make complaint reporting easy.</li>
+<li>Improve public awareness.</li>
+<li>Track complaint status.</li>
+<li>Support cleaner and safer communities.</li>
+</ul>
+
+<h2>Proposed Solution</h2>
+<p>
+A digital platform where citizens can report
+local problems and check their progress.
+</p>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Report Problem</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>REPORT A PROBLEM</h1>
+<p>Help Improve Your Area</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>Complaint Form</h2>
+
+<form id="reportForm">
+
+<input id="name" placeholder="Enter Your Name" required>
+
+<input id="area" placeholder="Enter Area / Street" required>
+
+<select id="type" required>
+<option value="">Select Problem</option>
+<option>Pothole</option>
+<option>Broken Streetlight</option>
+<option>Garbage</option>
+<option>Drainage</option>
+<option>Other</option>
+</select>
+
+<textarea id="description"
+placeholder="Describe Your Problem" required></textarea>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+<p id="message"></p>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Track Complaint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>TRACK YOUR COMPLAINT</h1>
+<p>Know Your Complaint Status</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>Complaint Tracking</h2>
+
+<input id="complaintId"
+placeholder="Enter Your Complaint ID">
+
+<button onclick="trackComplaint()">Track Status</button>
+
+<div id="result"></div>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>CONTACT US</h1>
+<p>We Welcome Your Feedback</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="report.html">Report Problem</a>
+<a href="track.html">Track Complaint</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>Get In Touch</h2>
+
+<p>Project Name: My Area, My Problem</p>
+
+<p>Purpose: Public Issue Reporting System</p>
+
+<p>Location: Bengaluru, Karnataka</p>
+
+<h2>Send Your Feedback</h2>
+
+<form id="contactForm">
+
+<input placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="contactMessage"></p>
+</div>
+
+<footer>My Area, My Problem © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
