@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #333;
+}
+
+header {
+    background: #164b78;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #102f4b;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    background: #dcecf8;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    color: #164b78;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1675b9;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.container {
+    background: white;
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 300px;
+}
+
+h2 {
+    color: #164b78;
+    margin-bottom: 20px;
+}
+
+p, li {
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #eaf2f8;
+    padding: 25px;
+    flex: 1;
+    min-width: 180px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #164b78;
+    margin-bottom: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 110px;
+}
+
+button {
+    background: #1675b9;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #102f4b;
+}
+
+#message, #result, #contactMessage {
+    margin-top: 20px;
+    color: #167047;
+    font-weight: bold;
+}
+
+footer {
+    background: #102f4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media(max-width:700px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
